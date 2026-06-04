@@ -1,0 +1,2 @@
+ALTER TABLE users
+ADD COLUMN secondary_phone VARCHAR(20) NULL;
